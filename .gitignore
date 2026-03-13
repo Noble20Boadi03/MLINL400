@@ -1,0 +1,25 @@
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore virtual environment folders
+venv/
+.env/
+
+
+
+# Ignore model files
+*.joblib
+*.pkl
+
+
+
+# Ignore other unnecessary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
